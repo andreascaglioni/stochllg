@@ -16,7 +16,7 @@ contourpy @ file:///home/conda/feedstock_root/build_artifacts/contourpy_17314283
 cycler @ file:///home/conda/feedstock_root/build_artifacts/cycler_1733332471406/work
 debugpy @ file:///home/conda/feedstock_root/build_artifacts/debugpy_1741148389277/work
 decorator @ file:///home/conda/feedstock_root/build_artifacts/decorator_1740384970518/work
-docutils==0.21.2
+docutils==0.23.1
 exceptiongroup @ file:///home/conda/feedstock_root/build_artifacts/exceptiongroup_1733208806608/work
 executing @ file:///home/conda/feedstock_root/build_artifacts/executing_1733569351617/work
 fenics-basix @ file:///home/conda/feedstock_root/build_artifacts/fenics-basix-meta_1730468221018/work/python
